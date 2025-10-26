@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wanderlust - My Trips</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#001f3f", 
+                        "accent": "#d4af37",
+                        "background-light": "#f8f9fa",
+                        "background-dark": "#101c22",
+                        "text-light": "#0d171b",
+                        "text-dark": "#f8f9fa",
+                        "subtext-light": "#ced4da",
+                        "subtext-dark": "#6c757d",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="px-4 md:px-10 lg:px-20">
+<div class="flex items-center justify-between whitespace-nowrap border-b border-subtext-light/50 dark:border-subtext-dark/50 py-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">flight_takeoff</span>
+<h2 class="text-primary dark:text-accent text-xl font-bold tracking-tight">Wanderlust</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary dark:hover:text-accent transition-colors" href="#">My Trips</a>
+<a class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary dark:hover:text-accent transition-colors" href="#">Plan a New Trip</a>
+<a class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary dark:hover:text-accent transition-colors" href="#">Profile</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden md:flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-background-light text-sm font-bold tracking-wide hover:bg-primary/90 transition-all">
+<span class="truncate">Sign Out</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture, an abstract gradient of blue and gold" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC9fba7-3HidpeOSmDZvE-IEJusUL7yebhGCfRfC01vvinj55Y5YtbeZzkotRN-ufbeGpbwz6QLvGAM4VOvt2mYPNij2Mpjjnjkk1CazyUhr3XKPbgBisllXJ0Pn_beIrDr3I8x8WooV6EZDaRIvRhMySXPob9SSVS__dLtAzm7Xp9xtoO6ZVCmxxU68fJROBxPYcApPTxbA57KdzDk791KQOtTI9N710Wi5q5tbe9wN2Y-4SAdAJfwVyikL3AerputZ2zaDpolnpg");'></div>
+<button class="md:hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1 px-4 md:px-10 lg:px-20 py-8">
+<div class="max-w-6xl mx-auto">
+<div class="flex flex-wrap justify-between items-center gap-4 mb-8">
+<div class="flex flex-col gap-2">
+<h1 class="text-4xl md:text-5xl font-extrabold tracking-tighter text-primary dark:text-white">My Trips</h1>
+<p class="text-subtext-dark dark:text-subtext-light text-lg">Manage your upcoming and past adventures.</p>
+</div>
+</div>
+<div class="pb-3 mb-6">
+<div class="flex border-b border-subtext-light/50 dark:border-subtext-dark/50 gap-8">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary dark:border-b-accent pb-3 pt-2" href="#">
+<p class="text-primary dark:text-accent text-base font-bold">Upcoming Trips</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-subtext-dark dark:text-subtext-light pb-3 pt-2 hover:border-b-primary/50 dark:hover:border-b-accent/50 transition-colors" href="#">
+<p class="text-base font-bold">Past Trips</p>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<div class="p-4 bg-background-light dark:bg-background-dark rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-1">
+<div class="flex flex-col sm:flex-row items-stretch justify-between gap-6">
+<div class="w-full sm:w-1/3 bg-center bg-no-repeat aspect-square sm:aspect-auto bg-cover rounded-lg" data-alt="A stunning view of the Eiffel Tower in Paris at sunset" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBhzX8G8EQiCO4LhhNs8lYNSPuLK1fQCjDwxsAKOaU_2eUPZAj991K3InfPAXSyYjJNcaPACE2puK5ROBSmUUlQ019JjnSOG_aQKU7fiA8KiOIi0gLRmNZA0nJMO99kdcOUxcevXwVedwuX3OzWmitQzp80wakHSCZqCfA0W3KYWzM9WAy7yV821Ze3nY2xQc3sqcEKLhySSQtL9RSiBPCDjQDGT-3jONiZ0YY4FrV5hnQnSF3VxOGy5Y-rYD-b9z747FoLfhXUxxY");'></div>
+<div class="flex flex-1 flex-col justify-between gap-4">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+<p class="text-green-600 dark:text-green-400 text-sm font-semibold">Confirmed</p>
+</div>
+<p class="text-primary dark:text-white text-2xl font-bold">Parisian Holiday</p>
+<p class="text-subtext-dark dark:text-subtext-light text-sm">August 15 - August 22, 2024</p>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="flex items-center justify-center gap-2 rounded-lg h-10 px-4 bg-primary text-background-light text-sm font-bold hover:bg-primary/90 transition-all flex-1 min-w-[120px]">
+<span class="material-symbols-outlined text-base">visibility</span>
+<span class="truncate">View Details</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-lg h-10 px-4 bg-accent text-primary text-sm font-bold hover:bg-accent/90 transition-all flex-1 min-w-[120px]">
+<span class="material-symbols-outlined text-base">download</span>
+<span class="truncate">Download Ticket</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="p-4 bg-background-light dark:bg-background-dark rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-1">
+<div class="flex flex-col sm:flex-row items-stretch justify-between gap-6">
+<div class="w-full sm:w-1/3 bg-center bg-no-repeat aspect-square sm:aspect-auto bg-cover rounded-lg" data-alt="The Shibuya Crossing in Tokyo at night, bustling with people and neon lights" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAiaUbafi4f5GxgdQTvTClB3q4t0YP_6BGT2_D9A3aGWYSSZO2idvD9bILt6Xzd7xfLiyeG9s293TX4wt1ln7rS9yIJbXeUz7KzLeJfralJKGKR8CQWnS2fbfUA7NlkmHbjBHUKnl4td5Gl4akM-cdLIHFclq_DZOYgaVvbXhSdTQeIOxiUBGSKQyrYFvpv1g_HhR03RGEfNomSjbLy3-PXCwTBkrWYSbJmVpkGlhyR4zCLiCIvjYdsyaihuRSzdTLiNoRYLjeFbQM");'></div>
+<div class="flex flex-1 flex-col justify-between gap-4">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="w-2 h-2 rounded-full bg-yellow-500"></span>
+<p class="text-yellow-600 dark:text-yellow-400 text-sm font-semibold">Awaiting Payment</p>
+</div>
+<p class="text-primary dark:text-white text-2xl font-bold">Tokyo Adventure</p>
+<p class="text-subtext-dark dark:text-subtext-light text-sm">September 5 - September 12, 2024</p>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="flex items-center justify-center gap-2 rounded-lg h-10 px-4 bg-primary text-background-light text-sm font-bold hover:bg-primary/90 transition-all flex-1 min-w-[120px]">
+<span class="material-symbols-outlined text-base">visibility</span>
+<span class="truncate">View Details</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-lg h-10 px-4 bg-red-600 text-white text-sm font-bold hover:bg-red-700 transition-all flex-1 min-w-[120px]">
+<span class="material-symbols-outlined text-base">cancel</span>
+<span class="truncate">Cancel Trip</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="p-4 bg-background-light dark:bg-background-dark rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-1">
+<div class="flex flex-col sm:flex-row items-stretch justify-between gap-6">
+<div class="w-full sm:w-1/3 bg-center bg-no-repeat aspect-square sm:aspect-auto bg-cover rounded-lg" data-alt="Ancient Roman Colosseum in Rome, Italy, under a blue sky" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDbHb9TxMWMKBhfEYG7nDva919gu1B-r4Fgwyi9z70Idfg0s1SvDR8NUFwZrILJTvulbbW4m5Fxo2Z0M9afnSv_j5gRi8l6fwuj3DyGNriuTRLvTvLc_nvgNm9i-WIKyxUsXTRD9C7rLPqTaf79UCjXJ-3_qr_U7ueyI8n5Cs48X5Z-AXIi50w01kKeOA2cfepgMCK117PV6v0rPEk7vdNu0K6oJ6AWYHxWa2TD3Fe0aGz_AOcRSGdJRY0ZPv7j3FMhxkkPA178LZg");'></div>
+<div class="flex flex-1 flex-col justify-between gap-4">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="w-2 h-2 rounded-full bg-blue-500"></span>
+<p class="text-blue-600 dark:text-blue-400 text-sm font-semibold">Rescheduled</p>
+</div>
+<p class="text-primary dark:text-white text-2xl font-bold">Roman Empire Tour</p>
+<p class="text-subtext-dark dark:text-subtext-light text-sm">October 20 - October 28, 2024</p>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="flex items-center justify-center gap-2 rounded-lg h-10 px-4 bg-primary text-background-light text-sm font-bold hover:bg-primary/90 transition-all flex-1 min-w-[120px]">
+<span class="material-symbols-outlined text-base">visibility</span>
+<span class="truncate">View Details</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-lg h-10 px-4 bg-gray-300 dark:bg-gray-600 text-primary dark:text-white text-sm font-bold hover:bg-gray-400 dark:hover:bg-gray-700 transition-all flex-1 min-w-[120px]">
+<span class="material-symbols-outlined text-base">schedule</span>
+<span class="truncate">Reschedule</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

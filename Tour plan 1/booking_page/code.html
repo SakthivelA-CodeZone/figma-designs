@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Booking Confirmation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1193d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 md:px-20 lg:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#e7eff3] dark:border-b-primary/20 px-4 sm:px-10 py-3">
+<div class="flex items-center gap-4 text-slate-900 dark:text-slate-50">
+<div class="size-6">
+<svg class="text-primary" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 dark:text-slate-50 text-lg font-bold leading-tight tracking-[-0.015em]">Wanderlust</h2>
+</div>
+<div class="flex flex-1 justify-end gap-2 sm:gap-4">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-slate-50 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Contact Us</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7eff3] dark:bg-primary/20 text-slate-900 dark:text-slate-50 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/10 dark:hover:bg-primary/30 transition-colors">
+<span class="truncate">Help</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture, an abstract pattern" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBjTBrXdKoxH9aieErWlVyf5FmChTq1Gw9TfgTNHD4W-RJFUQWZSblImsqBpYmMUqz1xQPULddL00WWfC2JcXAphzY_R4jmyiUchBQWmwh8P34acOYGP75_FiRtISnCBBoaQH5Cu-flJlywhytWe6CbwKB0V0hq5_AZyZbQ5IsgqfsPUVOUNIPwPyYX0CRxBJCFR4kgtIzPqNg9sTUDYWCpR88BpnjQaUpsWciZrWjmofNe0WhrjLRR8v8-uuXhP4UW87EniNw1m9Y");'></div>
+</div>
+</header>
+<main class="flex-1 py-10">
+<div class="flex flex-col gap-8">
+<div class="flex flex-wrap justify-between gap-4 p-4 items-center">
+<div class="flex min-w-72 flex-col gap-3">
+<p class="text-slate-900 dark:text-slate-50 text-4xl font-black leading-tight tracking-[-0.033em]">Booking Confirmed!</p>
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal leading-normal">You're all set! Your trip to the beautiful city of Paris is officially booked. We've sent a confirmation to your email.</p>
+</div>
+<div class="bg-primary/10 dark:bg-primary/20 text-primary p-4 rounded-full">
+<span class="material-symbols-outlined text-4xl">check_circle</span>
+</div>
+</div>
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start shadow-[0_0_12px_rgba(0,0,0,0.05)] bg-slate-50 dark:bg-background-dark border border-slate-200 dark:border-primary/20">
+<div class="w-full @xl:w-1/3 bg-center bg-no-repeat aspect-video @xl:aspect-auto @xl:h-full bg-cover rounded-t-xl @xl:rounded-l-xl @xl:rounded-r-none" data-alt="Scenic view of the Eiffel Tower in Paris" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA0cua0ihUWk0BJVBEIALOr6w8UeXGHV14WKgMg_D6xjpr5AUL7D0ckBEw4XZdnXNSRyBNsrk75Yg6kty-NbnHyvYyWVt4WDBHTDGvs7Kf2dvgNRouHN8KYi98mQYnsvmBSsBLKojyRHi9cA8nTRTxNREeK-aMnDsr-ub2Xgu2eGPGodHeMOEk6fsbwEbk2rAPDhE2uDsR6FI_nlaqyxpc66T7NIiPFqNSoTKUZnr-dpJIFs54L7sigupwVt-meK8G1_SvGzwJ_0PY");'></div>
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-1 p-4 @xl:p-6">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">BOOKING ID: 12345ABC</p>
+<p class="text-slate-900 dark:text-slate-50 text-lg font-bold leading-tight tracking-[-0.015em]">The Parisian Dream</p>
+<div class="flex flex-col gap-3 mt-2">
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal leading-normal">A 7-day immersive experience in Paris, France.</p>
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal leading-normal">August 15, 2024 - August 22, 2024</p>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 border-t border-b border-solid border-slate-200 dark:border-primary/20">
+<div class="flex flex-col gap-1 p-4 pr-2 border-b sm:border-b-0 sm:border-r border-solid border-slate-200 dark:border-primary/20">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Travelers</p>
+<p class="text-slate-900 dark:text-slate-50 text-sm font-normal leading-normal">John Doe, Jane Doe</p>
+</div>
+<div class="flex flex-col gap-1 p-4 pl-2 sm:pl-4 border-b sm:border-b-0 border-solid border-slate-200 dark:border-primary/20">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Total Paid</p>
+<p class="text-slate-900 dark:text-slate-50 text-sm font-normal leading-normal">$5,000.00</p>
+</div>
+<div class="flex flex-col gap-1 p-4 pr-2 border-b sm:border-b-0 sm:border-r border-solid border-slate-200 dark:border-primary/20">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Payment Method</p>
+<p class="text-slate-900 dark:text-slate-50 text-sm font-normal leading-normal">Visa ending in 1234</p>
+</div>
+<div class="flex flex-col gap-1 p-4 pl-2 sm:pl-4">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Booking Date</p>
+<p class="text-slate-900 dark:text-slate-50 text-sm font-normal leading-normal">July 26, 2024</p>
+</div>
+</div>
+<div class="flex justify-stretch">
+<div class="flex flex-1 gap-3 flex-wrap px-4 py-3 justify-start">
+<button class="flex min-w-[84px] max-w-[480px] flex-1 sm:flex-none cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-slate-50 text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">View Itinerary</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] flex-1 sm:flex-none cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-[#e7eff3] dark:bg-primary/20 text-slate-900 dark:text-slate-50 text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/10 dark:hover:bg-primary/30 transition-colors">
+<span class="truncate">Add to Calendar</span>
+</button>
+</div>
+</div>
+<div class="px-4 py-8 bg-slate-100 dark:bg-background-dark rounded-xl border border-slate-200 dark:border-primary/20">
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-50 mb-4">What's Next?</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="flex items-start gap-4">
+<div class="bg-primary/10 text-primary p-3 rounded-full">
+<span class="material-symbols-outlined">email</span>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-slate-50">Check your email</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm">We've sent you a confirmation email with all your booking details.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="bg-primary/10 text-primary p-3 rounded-full">
+<span class="material-symbols-outlined">luggage</span>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-slate-50">Prepare for your trip</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Check out our travel guide for tips and recommendations for your destination.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="bg-primary/10 text-primary p-3 rounded-full">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-slate-50">Stay tuned</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm">We'll be in touch closer to your travel date with final reminders.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4 py-6 text-center">
+<p class="text-slate-500 dark:text-slate-400">Share your adventure!</p>
+<div class="flex gap-4">
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<svg class="feather feather-facebook" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<svg class="feather feather-twitter" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<svg class="feather feather-instagram" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+</a>
+</div>
+</div>
+</div>
+</main>
+<footer class="py-6 border-t border-slate-200 dark:border-primary/20 text-center text-sm text-slate-500 dark:text-slate-400">
+<p>© 2024 Wanderlust. All rights reserved.</p>
+<div class="flex justify-center gap-4 mt-2">
+<a class="hover:text-primary dark:hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-primary dark:hover:text-primary transition-colors" href="#">Privacy Policy</a>
+</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>
